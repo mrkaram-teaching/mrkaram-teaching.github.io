@@ -213,10 +213,17 @@ nav.menu a.active{background:var(--ink);color:#fff}
   border:3px solid var(--ink);border-radius:26px;padding:26px;box-shadow:var(--shadow);
   display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;margin-bottom:26px
 }
+.featured{background:linear-gradient(135deg,#FFF7E3,#FFEDF0);margin-bottom:28px}
+.feat-in{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.feat-in .ico{margin-bottom:0}
+.feat-in h3{font-size:1.25rem}
+.feat-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
+.feat-foot span{font-size:.84rem;color:#8A7CA5;font-weight:700}
+@media(max-width:640px){.feat-in{grid-template-columns:1fr}}
 .word-card .big{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:800;color:var(--grape-deep);line-height:1.2}
 .word-card .ar{font-size:1.25rem;font-weight:800}
 .word-card .pron{color:var(--ink-soft);font-weight:700}
-.word-card .sent{background:#fff;border:2px dashed rgba(43,33,64,.25);border-radius:16px;padding:10px 14px;margin-top:10px;font-size:.95rem}
+.word-card .sent{background:#fff;border:2px dashed rgba(43,33,64,.25);border-radius:16px;padding:10px 14px;margin-top:10px;font-size:.95rem;max-width:560px}
 .word-badge{
   background:var(--sun);border:3px solid var(--ink);border-radius:20px;padding:12px 16px;text-align:center;
   font-weight:800;font-size:.9rem;min-width:110px

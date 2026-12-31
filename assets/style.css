@@ -193,7 +193,7 @@ nav.menu a.active{background:var(--ink);color:#fff}
   background:linear-gradient(180deg,rgba(43,33,64,.05),rgba(43,33,64,.45))
 }
 .video-body{padding:14px 16px 18px;flex:1}
-.video-body h4{font-size:1rem;margin:0 0 .3em;line-height:1.5}
+.video-body h4{font-size:1rem;margin:0 0 .3em;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .video-body span{font-size:.82rem;color:var(--ink-soft);font-weight:700}
 .channel-box{
   display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;

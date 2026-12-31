@@ -1,20 +1,70 @@
 {
-  "updated": "2026-12-31T06:37:00+02:00",
+  "updated": "2026-12-31T06:40:17+02:00",
   "channel": {
     "name": "مستر كرم صانع البهجة",
     "url": "https://www.youtube.com/@mrkaram2179",
     "id": "UCKYRQA4MzDP1hWmpPXTXzKg"
   },
   "videos": [
-    {"id": "FTInyWKRIJk", "title": "Your Child Isn't Stupid Episode 1 - Your Child Is Using the Wrong Method", "published": ""},
-    {"id": "iQxlSa18MfI", "title": "8 Sentences your child needs to know to speak English", "published": ""},
-    {"id": "VKkZnB717uc", "title": "Is your child studying English but still can't speak it", "published": ""},
-    {"id": "hHFc4pdv2P8", "title": "The Right Way to Help a Child Remember Words the First Time", "published": ""},
-    {"id": "o3AcMVB-wSk", "title": "The fastest way to get a child to speak a full English sentence", "published": ""},
-    {"id": "0ozfVIWIy3c", "title": "Don't teach your child words, teach them these things instead", "published": ""},
-    {"id": "OXff1Jf2jm4", "title": "The curriculum has changed - how it will affect your child", "published": ""},
-    {"id": "NskjiNicsSg", "title": "Who Will Win the Challenge - Final English Review, 2nd Grade", "published": ""},
-    {"id": "so2DR9pXQBY", "title": "90 Days, 20 Minutes a Day - The Results", "published": ""},
-    {"id": "U3_vc-IC-7g", "title": "4th Grade English Curriculum 2027 - Challenge Every Unit in 4 Minutes", "published": ""}
+    {
+      "id": "FTInyWKRIJk",
+      "title": "إبنك مش غبى الحلقة 1 👩‍🎓 إبنك عنده طريقة غلط 🙋 إبنك لما بيذاكر بيقرأ بس ولا بيسأل نفسه؟؟؟؟",
+      "published": ""
+    },
+    {
+      "id": "iQxlSa18MfI",
+      "title": "8 جمل لو إبنك عرفهم هيتكلم انجليزى 🤷 الطريقة اللى بتخلى الطفل يفتكر الكلمة من أول مرة 👍 جرب وشوف 🤦",
+      "published": ""
+    },
+    {
+      "id": "VKkZnB717uc",
+      "title": "إبنك بيذاكر انجليزي ومش عارف يتكلم ⁉️ الحاجة الوحيدة اللى بتفرق بين طالب بيتكلم وطالب بيحفظ 🤦",
+      "published": ""
+    },
+    {
+      "id": "hHFc4pdv2P8",
+      "title": "الطريقة الصحيحة اللى بتخلى الطفل يفتكر الكلمة من أول مرة 👍 إبنك بيذاكر انجليزي ومش بيتكلم ⁉️",
+      "published": ""
+    },
+    {
+      "id": "o3AcMVB-wSk",
+      "title": "أسرع طريقة تخلى طفل يقول جملة انجليزي كاملة 👍 الطريقة اللى بتخلى الطفل يفتكر الكلمة من أول مرة 🏆🤦",
+      "published": ""
+    },
+    {
+      "id": "0ozfVIWIy3c",
+      "title": "متعلمش إبنك كلمات ❌ علمه الحاجات دى ✅ الفرق اللى بيحدد إبنك هيعرف يكلم انجليزى ولا لأ 🧏 5 جمل",
+      "published": ""
+    },
+    {
+      "id": "OXff1Jf2jm4",
+      "title": "المنهج اتغير ⁉️ خلينى اقولك ايه إللى هيأثر على إبنك 👩‍🎓 الشرح فى لعبة 🤷 والنتيجة مش متوقعة 🏆",
+      "published": ""
+    },
+    {
+      "id": "NskjiNicsSg",
+      "title": "مين هيكسب التحدى فى المراجعة النهائية للغة الإنجليزية/ الصف الثانى الابتدائي 👩‍🎓 التعلم باللعب",
+      "published": ""
+    },
+    {
+      "id": "so2DR9pXQBY",
+      "title": "90 يوم ، 20 دقيقة فى اليوم _ والنتيجة اللى مش هتصدقها 👍 لو إبنك بيخاف يتكلم انجليزي ⁉️ الكلمات ❌",
+      "published": ""
+    },
+    {
+      "id": "lpEup0Inv6A",
+      "title": "متعلمش إبنك كلمات ❌ علمه الحاجات دى ✅ 10 جمل انجليزي لو إبنك عرفهم هيتكلم 🧏 الحل مش فى الكلمات 🤦",
+      "published": ""
+    },
+    {
+      "id": "U3_vc-IC-7g",
+      "title": "منهج سنة رابعة ابتدائى انجليزى 2027 👩‍🎓 تحدى كل وحدة فى 4 دقائق فقط 🏆 الشرح فى لعبة رووعة 🤷🏆",
+      "published": ""
+    },
+    {
+      "id": "8qCo_fkHyww",
+      "title": "لو إبنك بيخاف يتكلم انجليزي ⁉️ الحل بجد مش فى الكلمات 🤦 النتيجة مش هتصدقها 👍 بجد فخور بيكم 🏆",
+      "published": ""
+    }
   ]
 }

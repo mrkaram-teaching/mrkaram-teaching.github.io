@@ -305,6 +305,7 @@ footer p{font-size:.92rem;color:#C9BFDD}
   .footer-grid{grid-template-columns:1fr 1fr}
   .word-card{grid-template-columns:1fr}
 }
+@media(max-width:430px){.brand .txt{display:none}}
 @media(max-width:640px){
   body{font-size:17px}
   section[id]{scroll-margin-top:78px}
@@ -313,7 +314,8 @@ footer p{font-size:.92rem;color:#C9BFDD}
   .brand .dot{width:36px;height:36px;border-radius:11px;font-size:1.1rem}
   nav.menu{flex-wrap:nowrap;overflow-x:auto;gap:2px;scrollbar-width:none;-ms-overflow-style:none}
   nav.menu::-webkit-scrollbar{display:none}
-  nav.menu a{white-space:nowrap;font-size:.88rem;padding:7px 10px}
+  nav.menu a{white-space:nowrap;font-size:.84rem;padding:6px 9px}
+  .brand span{white-space:nowrap}
   .sec{padding:44px 0}
   .g3,.g4,.g2,.video-grid,.words-grid{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr}

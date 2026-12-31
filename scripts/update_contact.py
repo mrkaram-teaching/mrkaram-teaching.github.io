@@ -1,14 +1,10 @@
-"""قسم التواصل: مواعيد الرد حسب اليوم + نصيحة تواصل، بيتحدثوا كل يوم."""
+"""قسم التواصل: طريقة الرد + نصيحة تواصل، بيتحدثوا كل يوم."""
 from common import now_iso, write_json
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
 AR_DAYS = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
-HOURS = {
-    4: "من 2 العصر لـ 9 بالليل (يوم الجمعة)",
-    5: "من 10 الصبح لـ 9 بالليل",
-}
-DEFAULT_HOURS = "من 10 الصبح لـ 9 بالليل"
+REPLY_NOTE = "برد على الواتساب في أقرب وقت"
 
 TIPS = [
     "لو عايز تحجز حفلة، ابعت عدد الأطفال والسن والمكان في أول رسالة.",
@@ -22,7 +18,7 @@ TIPS = [
 ]
 
 now = datetime.now(ZoneInfo("Africa/Cairo"))
-hours = HOURS.get(now.weekday(), DEFAULT_HOURS)
+hours = REPLY_NOTE
 tip = TIPS[now.toordinal() % len(TIPS)]
 
 write_json("contact.json", {

@@ -124,24 +124,23 @@
   function activeNav() {
     var links = document.querySelectorAll("nav.menu a");
     if (!links.length) { return; }
-    var sections = [];
+    var secs = [];
     for (var i = 0; i < links.length; i++) {
-      var id = links[i].getAttribute("href").replace("#", "");
-      var el = document.getElementById(id);
-      if (el) { sections.push({ link: links[i], el: el }); }
+      var el = document.getElementById(links[i].getAttribute("href").replace("#", ""));
+      if (el) { secs.push({ link: links[i], el: el }); }
     }
-    if (!("IntersectionObserver" in window)) { return; }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          sections.forEach(function (s) { s.link.classList.remove("active"); });
-          for (var k = 0; k < sections.length; k++) {
-            if (sections[k].el === en.target) { sections[k].link.classList.add("active"); }
-          }
-        }
-      });
-    }, { threshold: 0.25 });
-    sections.forEach(function (s) { io.observe(s.el); });
+    function update() {
+      var y = (window.pageYOffset || document.documentElement.scrollTop) + 140;
+      var best = null;
+      for (var k = 0; k < secs.length; k++) {
+        if (secs[k].el.offsetTop <= y) { best = secs[k]; }
+      }
+      for (var m = 0; m < secs.length; m++) { secs[m].link.classList.remove("active"); }
+      if (best) { best.link.classList.add("active"); }
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
   }
 
   /* ---------- تشغيل ---------- */

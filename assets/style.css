@@ -38,6 +38,7 @@ h1,h2,h3,h4{margin:0 0 .4em;line-height:1.35;font-weight:800}
 p{margin:0 0 1em}
 .wrap{width:min(1140px,92vw);margin-inline:auto}
 section{position:relative}
+section[id]{scroll-margin-top:92px}
 
 /* ===== شريط علوي ===== */
 .topbar{
@@ -306,6 +307,13 @@ footer p{font-size:.92rem;color:#C9BFDD}
 }
 @media(max-width:640px){
   body{font-size:17px}
+  section[id]{scroll-margin-top:78px}
+  .topbar-in{flex-wrap:nowrap;gap:8px;padding:8px 0}
+  .brand{font-size:1rem;gap:8px}
+  .brand .dot{width:36px;height:36px;border-radius:11px;font-size:1.1rem}
+  nav.menu{flex-wrap:nowrap;overflow-x:auto;gap:2px;scrollbar-width:none;-ms-overflow-style:none}
+  nav.menu::-webkit-scrollbar{display:none}
+  nav.menu a{white-space:nowrap;font-size:.88rem;padding:7px 10px}
   .sec{padding:44px 0}
   .g3,.g4,.g2,.video-grid,.words-grid{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr}

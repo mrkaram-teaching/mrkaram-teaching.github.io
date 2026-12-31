@@ -214,10 +214,11 @@ nav.menu a.active{background:var(--ink);color:#fff}
   display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;margin-bottom:26px
 }
 .featured{background:linear-gradient(135deg,#FFF7E3,#FFEDF0);margin-bottom:28px}
-.feat-in{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.feat-in{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;max-width:900px}
 .feat-in .ico{margin-bottom:0}
 .feat-in h3{font-size:1.25rem}
-.feat-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
+.feat-body{min-width:0}
+.feat-foot{display:flex;align-items:center;justify-content:flex-start;gap:14px;flex-wrap:wrap;margin-top:10px}
 .feat-foot span{font-size:.84rem;color:#8A7CA5;font-weight:700}
 @media(max-width:640px){.feat-in{grid-template-columns:1fr}}
 .word-card .big{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:800;color:var(--grape-deep);line-height:1.2}

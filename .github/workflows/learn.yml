@@ -1,0 +1,52 @@
+# قسم تعلم الإنجليزي: أداة يومية بتحدّث بيانات القسم وتنشر الموقع
+name: "قسم 3 - تعلم إنجليزي"
+
+on:
+  schedule:
+    - cron: "0 8 * * *"   # 10 صباحاً بتوقيت القاهرة
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: تحديث بيانات قسم تعلم الإنجليزي
+        run: python3 scripts/update_learn.py
+      - name: حفظ التحديث في المستودع
+        run: |
+          git config user.name "mrkaram-site-bot"
+          git config user.email "karam2020345@gmail.com"
+          git add data/learn.json
+          if git diff --cached --quiet; then
+            echo "لا يوجد تغيير النهاردة"
+          else
+            git commit -m "تحديث قسم تعلم الإنجليزي $(date -u +%F)"
+            git pull --rebase --autostash origin main || true
+            git push
+          fi
+      - name: تجهيز ملفات الموقع
+        run: |
+          mkdir -p _site
+          rsync -a --exclude .git --exclude .github --exclude scripts --exclude _site ./ _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

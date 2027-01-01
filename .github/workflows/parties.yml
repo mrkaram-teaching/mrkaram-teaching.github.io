@@ -43,7 +43,7 @@ jobs:
       - name: تجهيز ملفات الموقع
         run: |
           mkdir -p _site
-          rsync -a --exclude .git --exclude .github --exclude scripts --exclude _site ./ _site/
+          rsync -a --exclude .git --exclude .github --exclude scripts --exclude _site --exclude HANDOVER.md --exclude README.md ./ _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

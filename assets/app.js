@@ -35,6 +35,12 @@
     } catch (e) { return ""; }
   }
 
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[<>&"]/g, function (c) {
+      return { "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;" }[c];
+    });
+  }
+
   /* ---------- عرض اليوم في قسم الحفلات ---------- */
   function renderFeatured(data) {
     if (!data || !data.featured) { return; }
@@ -52,10 +58,9 @@
   /* ---------- الفيديوهات ---------- */
   function renderVideos(data) {
     var grid = document.getElementById("video-grid");
-    if (!grid || !data || !data.videos || !data.videos.length) {
-      if (grid) {
-        grid.innerHTML = '<p style="color:#5B4F73">الفيديوهات موجودة على القناة، اضغط زر يوتيوب تحت.</p>';
-      }
+    if (!grid) { return; }
+    if (!data || !data.videos || !data.videos.length) {
+      grid.innerHTML = '<p class="loading-note">الفيديوهات موجودة على القناة، اضغط زر يوتيوب فوق.</p>';
       return;
     }
     var html = "";
@@ -63,17 +68,17 @@
     for (var i = 0; i < list.length; i++) {
       var v = list[i];
       if (!v || !v.id) { continue; }
-      var title = String(v.title || "فيديو جديد").replace(/[<>&]/g, "");
+      var title = esc(String(v.title || "فيديو جديد"));
       var when = v.published ? arDate(v.published) : "";
       html += '<a class="video-card" href="https://www.youtube.com/watch?v=' + encodeURIComponent(v.id) + '" target="_blank" rel="noopener">' +
         '<span class="video-thumb">' +
         '<img loading="lazy" src="https://i.ytimg.com/vi/' + encodeURIComponent(v.id) + '/hqdefault.jpg" alt="' + title + '">' +
-        '<span class="play">▶</span>' +
+        '<span class="play"></span>' +
         "</span>" +
         '<span class="video-body"><h4>' + title + "</h4><span>" + when + "</span></span>" +
         "</a>";
     }
-    grid.innerHTML = html || '<p style="color:#5B4F73">الفيديوهات موجودة على القناة، اضغط زر يوتيوب تحت.</p>';
+    grid.innerHTML = html || '<p class="loading-note">الفيديوهات موجودة على القناة، اضغط زر يوتيوب فوق.</p>';
   }
 
   /* ---------- كلمة اليوم ---------- */
@@ -90,7 +95,7 @@
     set("w-sent", w.sentence);
     set("w-emoji", w.emoji);
     set("w-date", arDate(data.updated));
-    if (data.home_tip) { set("home-tip", "💡 " + data.home_tip); }
+    if (data.home_tip) { set("home-tip", data.home_tip); }
   }
 
   /* ---------- بيانات التواصل ---------- */
@@ -100,6 +105,43 @@
     var t = document.getElementById("contact-tip");
     if (h && data.hours) { h.textContent = data.hours; }
     if (t && data.tip) { t.textContent = data.tip; }
+  }
+
+  /* ---------- معارض الصور (من data/gallery.json) ----------
+     كل صورة: { "src": "assets/img/parties/01.jpg", "alt": "وصف", "caption": "تعليق" }
+     لو مفيش صور، بنعرض خانات فاضية أنيقة مستنية الصور. */
+  var EMPTY_TEXT = {
+    parties: { title: "معرض صور الحفلات", sub: "قريبًا: صور من أيام الحفلات والأنشطة" },
+    activities: { title: "معرض صور الأنشطة", sub: "قريبًا: لقطات من الحصص والمسابقات" }
+  };
+
+  function renderGallery(key, items) {
+    var box = document.querySelector('[data-gallery="' + key + '"]');
+    if (!box) { return; }
+    items = (items || []).filter(function (it) { return it && it.src; });
+    var html = "";
+    if (items.length) {
+      for (var i = 0; i < items.length; i++) {
+        var it = items[i];
+        html += '<figure class="g-item">' +
+          '<img loading="lazy" src="' + esc(it.src) + '" alt="' + esc(it.alt || it.caption || "صورة من الحفلات") + '">' +
+          (it.caption ? '<figcaption class="g-cap">' + esc(it.caption) + "</figcaption>" : "") +
+          "</figure>";
+      }
+    } else {
+      var t = EMPTY_TEXT[key] || EMPTY_TEXT.parties;
+      html = '<div class="g-empty-band">' +
+        '<span class="g-ico">📷</span>' +
+        '<span><b>' + esc(t.title) + '</b><small>' + esc(t.sub) + '</small></span>' +
+        "</div>";
+    }
+    box.innerHTML = html;
+  }
+
+  function renderGalleries(data) {
+    data = data || {};
+    renderGallery("parties", data.parties);
+    renderGallery("activities", data.activities);
   }
 
   /* ---------- أنيميشن الظهور ---------- */
@@ -153,5 +195,6 @@
     loadJSON("data/videos.json").then(renderVideos);
     loadJSON("data/learn.json").then(renderWord);
     loadJSON("data/contact.json").then(renderContact);
+    loadJSON("data/gallery.json").then(renderGalleries);
   });
 })();

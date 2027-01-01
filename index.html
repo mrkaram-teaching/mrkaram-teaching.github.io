@@ -12,15 +12,17 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFC93C'/%3E%3Ccircle cx='32' cy='26' r='11' fill='%23FF6B6B'/%3E%3Cpath d='M14 46h36' stroke='%232B2140' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261231c">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;600;700;800&family=Lora:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=20270101a">
 </head>
 <body>
 
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="#top">
-      <span class="dot">🎈</span>
+      <span class="dot" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="12" r="8" fill="#FF6B6B"/><path d="M16 20v6M12 28h8" stroke="#241A3B" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>
+      </span>
       <span class="txt">مستر كرم<small>صانع البهجة</small></span>
     </a>
     <nav class="menu" id="menu">
@@ -36,9 +38,20 @@
 
 <!-- ===================== الهيرو ===================== -->
 <section class="hero">
+  <div class="hero-bunting" aria-hidden="true">
+    <svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+      <path d="M0 8C200 46 400 46 600 26 800 6 1000 34 1200 18" stroke="#241A3B" stroke-width="3" fill="none"/>
+      <g>
+        <path d="M110 22l38 6-19 34z" fill="#FF6B6B"/><path d="M240 30l38 4-18 34z" fill="#FFC93C"/>
+        <path d="M370 33l38 0-18 36z" fill="#4EC5F1"/><path d="M500 30l38-3-18 36z" fill="#3DD68C"/>
+        <path d="M630 24l38-5-18 37z" fill="#8B5CF6"/><path d="M760 22l38-4-18 36z" fill="#FF6B6B"/>
+        <path d="M890 22l38 0-18 36z" fill="#FFC93C"/><path d="M1020 18l38 3-18 36z" fill="#4EC5F1"/>
+      </g>
+    </svg>
+  </div>
   <div class="wrap hero-grid">
-    <div>
-      <span class="pill">🎉 مستر كرم • صانع البهجة</span>
+    <div class="hero-copy">
+      <span class="pill">مستر كرم • صانع البهجة</span>
       <h1>نتعلم.. نلعب.. نتحدى.. <span>ونصنع أجمل الذكريات</span></h1>
       <p class="lead">
         أنا مستر كرم، معلم إنجليزي تأسيس ومنهج ابتدائي. وبعمل حفلات وأيام ترفيهية ومسابقات
@@ -46,9 +59,9 @@
         هنا تلاقي الحفلات، وفيديوهات القناة، وطريقة تخلي ابنك يحب الإنجليزي.
       </p>
       <div class="hero-cta">
-        <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أحجز حفلة أو يوم ترفيهي" href="#">💬 احجز حفلة على واتساب</a>
-        <a class="btn ghost" href="#videos">▶️ شوف فيديوهات القناة</a>
-        <a class="btn sky" href="#learn">📚 ابدأ يتعلم إنجليزي</a>
+        <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أحجز حفلة أو يوم ترفيهي" href="#">احجز حفلة على واتساب</a>
+        <a class="btn ghost" href="#videos">شوف فيديوهات القناة</a>
+        <a class="btn sky" href="#learn">ابدأ يتعلم إنجليزي</a>
       </div>
       <div class="hero-tags">
         <span>حفلات أطفال</span>
@@ -70,24 +83,24 @@
         <circle cx="210" cy="200" r="168" fill="#fff" opacity=".55"/>
         <circle cx="210" cy="200" r="140" fill="url(#g1)" opacity=".18"/>
         <g class="floaty">
-          <rect x="150" y="232" width="76" height="76" rx="16" fill="#FF6B6B" stroke="#2B2140" stroke-width="6"/>
+          <rect x="150" y="232" width="76" height="76" rx="16" fill="#FF6B6B" stroke="#241A3B" stroke-width="6"/>
           <text x="188" y="284" text-anchor="middle" font-family="Verdana,sans-serif" font-size="40" font-weight="bold" fill="#fff">A</text>
         </g>
         <g class="floaty d1">
-          <rect x="228" y="232" width="76" height="76" rx="16" fill="#4EC5F1" stroke="#2B2140" stroke-width="6"/>
+          <rect x="228" y="232" width="76" height="76" rx="16" fill="#4EC5F1" stroke="#241A3B" stroke-width="6"/>
           <text x="266" y="284" text-anchor="middle" font-family="Verdana,sans-serif" font-size="40" font-weight="bold" fill="#fff">B</text>
         </g>
         <g class="floaty d2">
-          <rect x="186" y="150" width="76" height="76" rx="16" fill="#FFC93C" stroke="#2B2140" stroke-width="6"/>
-          <text x="224" y="202" text-anchor="middle" font-family="Verdana,sans-serif" font-size="40" font-weight="bold" fill="#2B2140">C</text>
+          <rect x="186" y="150" width="76" height="76" rx="16" fill="#FFC93C" stroke="#241A3B" stroke-width="6"/>
+          <text x="224" y="202" text-anchor="middle" font-family="Verdana,sans-serif" font-size="40" font-weight="bold" fill="#241A3B">C</text>
         </g>
         <g class="floaty d1">
-          <circle cx="118" cy="126" r="34" fill="url(#g2)" stroke="#2B2140" stroke-width="6"/>
-          <path d="M118 152v22" stroke="#2B2140" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="118" cy="126" r="34" fill="url(#g2)" stroke="#241A3B" stroke-width="6"/>
+          <path d="M118 152v22" stroke="#241A3B" stroke-width="5" stroke-linecap="round"/>
         </g>
         <g class="floaty d2">
-          <ellipse cx="318" cy="122" rx="26" ry="32" fill="#FF6B6B" stroke="#2B2140" stroke-width="6"/>
-          <path d="M318 154v18" stroke="#2B2140" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="318" cy="122" rx="26" ry="32" fill="#FF6B6B" stroke="#241A3B" stroke-width="6"/>
+          <path d="M318 154v18" stroke="#241A3B" stroke-width="5" stroke-linecap="round"/>
         </g>
         <circle cx="92" cy="286" r="12" fill="#3DD68C"/>
         <circle cx="342" cy="272" r="10" fill="#FFC93C"/>
@@ -97,14 +110,29 @@
       </svg>
     </div>
   </div>
+
+  <div class="wrap hero-doors">
+    <a class="door door-party" href="#parties">
+      <span class="door-ico" aria-hidden="true">🎪</span>
+      <span class="door-txt"><b>حفلات وترفيه</b><small>باقات، ألعاب، وخطة حفلة كاملة</small></span>
+    </a>
+    <a class="door door-studio" href="#about">
+      <span class="door-ico" aria-hidden="true">🎬</span>
+      <span class="door-txt"><b>أنشطة وفيديوهات</b><small>القناة وآخر الفيديوهات</small></span>
+    </a>
+    <a class="door door-book" href="#learn">
+      <span class="door-ico" aria-hidden="true">📚</span>
+      <span class="door-txt"><b>تعلم إنجليزي</b><small>كلمة اليوم ونشاط البيت</small></span>
+    </a>
+  </div>
 </section>
 
 <!-- ===================== قسم 1: الحفلات ===================== -->
-<section class="sec bg-white" id="parties">
+<section class="sec sec-parties" id="parties">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">القسم الأول</span>
-      <h2>🎪 الحفلات والترفيه</h2>
+      <h2>الحفلات والترفيه</h2>
       <p>
         حفلة كاملة من أول الترحيب لحد التكريم: ألعاب حركية، مسابقات ذكاء، تحديات كلمات إنجليزي،
         وضحك كتير. الحفلة بتتظبط على مقاس المكان والسن والعدد.
@@ -189,108 +217,113 @@
         </ul>
       </article>
     </div>
-  </div>
-</section>
 
-<section class="sec bg-cream2">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">الألعاب</span>
-      <h2>🕹️ ألعاب ومسابقات الحفلة</h2>
-      <p>ألعاب بتستخدم أدوات بسيطة، وكل لعبة بتحمل هدف تعليمي أو مهاري مخفي جواها.</p>
+    <!-- معرض صور الحفلات: بيتعمر أوتوماتيك من data/gallery.json -->
+    <div class="gallery-block reveal" id="party-gallery-block">
+      <div class="gallery-head">
+        <h3>لقطات من الحفلات</h3>
+        <p>صور حقيقية من أيام الحفلات والأنشطة.</p>
+      </div>
+      <div class="gallery" id="party-gallery" data-gallery="parties">
+        <!-- الصور بتتحمّل من data/gallery.json -->
+      </div>
     </div>
-    <div class="chips reveal">
-      <span class="chip">برج المكعبات</span>
-      <span class="chip">الدومينو التعليمي</span>
-      <span class="chip">الكراسي الموسيقية</span>
-      <span class="chip">شد الحبل</span>
-      <span class="chip">البالونات</span>
-      <span class="chip">مسابقة الكلمات</span>
-      <span class="chip">صيد الألوان</span>
-      <span class="chip">تحدي الذاكرة</span>
-      <span class="chip">السلم والثعبان الحركي</span>
-      <span class="chip">ملك الكلمات</span>
-      <span class="chip">كوبايات وسرعة</span>
-      <span class="chip">من غير كلام</span>
-    </div>
-  </div>
-</section>
 
-<section class="sec bg-white">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">خطة الحفلة</span>
-      <h2>⏰ حفلة 3 ساعات بتتبني إزاي؟</h2>
-      <p>ده الشكل العام، وبيتظبط حسب عدد الأطفال والمساحة المتاحة.</p>
-    </div>
-    <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-time">0 - 20<br>دقيقة</div>
-        <div>
-          <h4>الترحيب وتقسيم الفرق</h4>
-          <p>كلمة افتتاحية تضحك، تقسيم عادل للفرق، وكل فريق يختار اسمه بالإنجليزي.</p>
-        </div>
+    <div class="strip reveal">
+      <div class="strip-head">
+        <span class="kicker kicker-soft">الألعاب</span>
+        <h3>ألعاب ومسابقات الحفلة</h3>
+        <p>ألعاب بتستخدم أدوات بسيطة، وكل لعبة بتحمل هدف تعليمي أو مهاري مخفي جواها.</p>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-time">20 - 80<br>دقيقة</div>
-        <div>
-          <h4>ألعاب حركية</h4>
-          <p>3 جولات ألعاب حركة وتحديات جماعية، بين كل جولة وجولة وقفة تنظيم سريعة.</p>
-        </div>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-time">80 - 140<br>دقيقة</div>
-        <div>
-          <h4>مسابقات إنجليزي وكلمات</h4>
-          <p>تحديات كلمات وتهجئة وجمل بسيطة، بمستوى كل مرحلة سنية.</p>
-        </div>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-time">140 - 180<br>دقيقة</div>
-        <div>
-          <h4>الجولة الأخيرة والتكريم</h4>
-          <p>تحدي نهائي بين الفريقين الأولين، توزيع شهادات وهدايا، وصورة جماعية.</p>
-        </div>
+      <div class="chips">
+        <span class="chip">برج المكعبات</span>
+        <span class="chip">الدومينو التعليمي</span>
+        <span class="chip">الكراسي الموسيقية</span>
+        <span class="chip">شد الحبل</span>
+        <span class="chip">البالونات</span>
+        <span class="chip">مسابقة الكلمات</span>
+        <span class="chip">صيد الألوان</span>
+        <span class="chip">تحدي الذاكرة</span>
+        <span class="chip">السلم والثعبان الحركي</span>
+        <span class="chip">ملك الكلمات</span>
+        <span class="chip">كوبايات وسرعة</span>
+        <span class="chip">من غير كلام</span>
       </div>
     </div>
-  </div>
-</section>
 
-<section class="sec bg-mint">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">ليه بنلعب؟</span>
-      <h2>💡 اللعب مش وقت ضايع</h2>
+    <div class="plan reveal">
+      <div class="plan-head">
+        <span class="kicker kicker-soft">خطة الحفلة</span>
+        <h3>حفلة 3 ساعات بتتبني إزاي؟</h3>
+        <p>ده الشكل العام، وبيتظبط حسب عدد الأطفال والمساحة المتاحة.</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">0 - 20<br>دقيقة</div>
+          <div>
+            <h4>الترحيب وتقسيم الفرق</h4>
+            <p>كلمة افتتاحية تضحك، تقسيم عادل للفرق، وكل فريق يختار اسمه بالإنجليزي.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">20 - 80<br>دقيقة</div>
+          <div>
+            <h4>ألعاب حركية</h4>
+            <p>3 جولات ألعاب حركة وتحديات جماعية، بين كل جولة وجولة وقفة تنظيم سريعة.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">80 - 140<br>دقيقة</div>
+          <div>
+            <h4>مسابقات إنجليزي وكلمات</h4>
+            <p>تحديات كلمات وتهجئة وجمل بسيطة، بمستوى كل مرحلة سنية.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">140 - 180<br>دقيقة</div>
+          <div>
+            <h4>الجولة الأخيرة والتكريم</h4>
+            <p>تحدي نهائي بين الفريقين الأولين، توزيع شهادات وهدايا، وصورة جماعية.</p>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="grid g3">
-      <article class="card reveal">
-        <div class="ico i-mint">😄</div>
-        <h3>الطفل بيتعلم وهو مبسوط</h3>
-        <p>لما الكلمة تبقى جوه لعبة، الطفل بيفتكرها بعد الحفلة وهي مرتبطة بضحكة.</p>
-      </article>
-      <article class="card reveal">
-        <div class="ico i-sky">🤝</div>
-        <h3>اللعب بيبني ثقة وفريق</h3>
-        <p>الطفل بيتكلم ويقود فريق ويساعد زميله، وده بيبني شخصيته بسرعة.</p>
-      </article>
-      <article class="card reveal">
-        <div class="ico i-sun">🏆</div>
-        <h3>المسابقة بتثبت المعلومة</h3>
-        <p>لما ينافس على كلمة، بيذاكرها من نفسه من غير ما حد يطلب منه.</p>
-      </article>
-    </div>
-    <div style="text-align:center;margin-top:30px" class="reveal">
-      <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أعرف تفاصيل حفلة" href="#">💬 عايز حفلة زي دي</a>
+
+    <div class="why reveal">
+      <div class="why-head">
+        <span class="kicker kicker-soft">ليه بنلعب؟</span>
+        <h3>اللعب مش وقت ضايع</h3>
+      </div>
+      <div class="grid g3">
+        <article class="card card-flat">
+          <div class="ico i-mint">😄</div>
+          <h3>الطفل بيتعلم وهو مبسوط</h3>
+          <p>لما الكلمة تبقى جوه لعبة، الطفل بيفتكرها بعد الحفلة وهي مرتبطة بضحكة.</p>
+        </article>
+        <article class="card card-flat">
+          <div class="ico i-sky">🤝</div>
+          <h3>اللعب بيبني ثقة وفريق</h3>
+          <p>الطفل بيتكلم ويقود فريق ويساعد زميله، وده بيبني شخصيته بسرعة.</p>
+        </article>
+        <article class="card card-flat">
+          <div class="ico i-sun">🏆</div>
+          <h3>المسابقة بتثبت المعلومة</h3>
+          <p>لما ينافس على كلمة، بيذاكرها من نفسه من غير ما حد يطلب منه.</p>
+        </article>
+      </div>
+      <div class="center-cta">
+        <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أعرف تفاصيل حفلة" href="#">عايز حفلة زي دي</a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ===================== قسم 2: أنشطتي + يوتيوب ===================== -->
-<section class="sec bg-sky" id="about">
+<section class="sec sec-studio" id="about">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">القسم الثاني</span>
-      <h2>🎬 أنشطتي والفيديوهات</h2>
+      <h2>أنشطتي والفيديوهات</h2>
       <p>أنا مش بس مدرس. بيني وبين الحفلات والمسابقات والتحديات حكاية طويلة.</p>
     </div>
 
@@ -317,41 +350,51 @@
       </article>
     </div>
 
-    <div style="margin-top:34px">
-      <div class="channel-box reveal">
-        <div class="channel-avatar">📺</div>
-        <div>
-          <h3>قناة «مستر كرم صانع البهجة»</h3>
-          <p>تأسيس إنجليزي، شرح المنهج، وتحديات ومسابقات بين الطلاب. كل أسبوع فيديو جديد.</p>
-        </div>
-        <a class="btn coral" href="https://www.youtube.com/@mrkaram2179?sub_confirmation=1" target="_blank" rel="noopener">🔔 اشترك في القناة</a>
+    <div class="channel-box reveal">
+      <div class="channel-avatar">▶</div>
+      <div class="channel-copy">
+        <h3>قناة «مستر كرم صانع البهجة»</h3>
+        <p>تأسيس إنجليزي، شرح المنهج، وتحديات ومسابقات بين الطلاب. كل أسبوع فيديو جديد.</p>
       </div>
+      <a class="btn youtube" href="https://www.youtube.com/@mrkaram2179?sub_confirmation=1" target="_blank" rel="noopener">اشترك في القناة</a>
+    </div>
 
-      <div class="video-grid" id="video-grid">
-        <!-- الفيديوهات بتتحدث أوتوماتيك كل يوم من أداة القناة -->
-        <p style="color:#5B4F73">بيتم تحميل أحدث الفيديوهات...</p>
+    <div class="video-grid" id="video-grid">
+      <!-- الفيديوهات بتتحدث أوتوماتيك كل يوم من أداة القناة -->
+      <p class="loading-note">بيتم تحميل أحدث الفيديوهات...</p>
+    </div>
+    <div class="center-cta">
+      <a class="btn ghost" href="https://www.youtube.com/@mrkaram2179/videos" target="_blank" rel="noopener">كل الفيديوهات على يوتيوب</a>
+    </div>
+
+    <!-- معرض صور الأنشطة: بيتعمر أوتوماتيك من data/gallery.json -->
+    <div class="gallery-block gallery-dark reveal" id="activity-gallery-block">
+      <div class="gallery-head">
+        <h3>لقطات من الأنشطة</h3>
+        <p>من الحصص والمسابقات والأيام الترفيهية.</p>
       </div>
-      <div style="text-align:center;margin-top:26px" class="reveal">
-        <a class="btn ghost" href="https://www.youtube.com/@mrkaram2179/videos" target="_blank" rel="noopener">▶️ كل الفيديوهات على يوتيوب</a>
+      <div class="gallery" id="activity-gallery" data-gallery="activities">
+        <!-- الصور بتتحمّل من data/gallery.json -->
       </div>
     </div>
 
-    <div style="margin-top:40px" id="videos">
-      <div class="sec-head reveal" style="margin-bottom:20px">
-        <h2 style="font-size:clamp(1.4rem,3.4vw,1.9rem)">ليه تتابع القناة؟</h2>
+    <div class="why reveal" id="videos">
+      <div class="why-head">
+        <span class="kicker kicker-soft">القناة</span>
+        <h3>ليه تتابع القناة؟</h3>
       </div>
       <div class="grid g3">
-        <article class="card reveal">
+        <article class="card">
           <div class="ico i-grape">🎁</div>
           <h3>تحديات ومسابقات</h3>
           <p>تحديات بين الطلاب بتخلي التعلم لعبة، وتقدر تنفذها في البيت أو الفصل.</p>
         </article>
-        <article class="card reveal">
+        <article class="card">
           <div class="ico i-sky">🗣️</div>
           <h3>تعلم نطق صح</h3>
           <p>كلمات وجمل بتتقال ببطء ووضوح، وابنك يكرر ورايا.</p>
         </article>
-        <article class="card reveal">
+        <article class="card">
           <div class="ico i-sun">💡</div>
           <h3>أفكار لأولياء الأمور</h3>
           <p>أفكار بسيطة تنفذها في البيت في 10 دقايق تفرق مع ابنك.</p>
@@ -362,100 +405,109 @@
 </section>
 
 <!-- ===================== قسم 3: تعلم إنجليزي ===================== -->
-<section class="sec bg-white" id="learn">
+<section class="sec sec-book" id="learn">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">القسم الثالث</span>
-      <h2>📚 تعلم إنجليزي</h2>
+      <h2>تعلم إنجليزي</h2>
       <p>من الصفر لحد ما ابنك يقول جملة كاملة بنفسه. كلمات بسيطة، نطق مكتوب بالعربي، ونشاط صغير كل يوم.</p>
     </div>
 
-    <div class="word-card reveal" id="word-card">
-      <div>
-        <div class="big" id="w-en">Hello</div>
-        <div class="ar" id="w-ar">أهلاً</div>
-        <div class="pron" id="w-pron">نطقها: هيللو</div>
-        <div class="sent" id="w-sent">Hello! My name is Karam.</div>
+    <div class="binder reveal">
+      <div class="binder-tabs" aria-hidden="true">
+        <span class="tab tab-1">كلمة اليوم</span>
+        <span class="tab tab-2">المنهج</span>
+        <span class="tab tab-3">نشاط البيت</span>
       </div>
-      <div class="word-badge">
-        <div>كلمة اليوم</div>
-        <div style="font-size:1.6rem" id="w-emoji">🌟</div>
-        <div style="font-size:.75rem;font-weight:700" id="w-date"></div>
-      </div>
-    </div>
+      <div class="binder-body">
 
-    <div class="grid g3" style="margin-bottom:34px">
-      <article class="card reveal">
-        <div class="ico i-sky">1️⃣</div>
-        <h3>تأسيس من الصفر</h3>
-        <p>الحروف وأصواتها، أول 100 كلمة، القراءة، وتكوين جملة من كلمتين.</p>
-      </article>
-      <article class="card reveal">
-        <div class="ico i-coral">2️⃣</div>
-        <h3>منهج ابتدائي</h3>
-        <p>شرح كلمات المنهج، قواعد بسيطة، وتدريب على أسئلة الامتحان.</p>
-      </article>
-      <article class="card reveal">
-        <div class="ico i-mint">3️⃣</div>
-        <h3>كلمات وألعاب</h3>
-        <p>كلمات جديدة كل حصة، وبتتثبت بلعبة أو مسابقة في آخر الحصة.</p>
-      </article>
-    </div>
+        <div class="word-card" id="word-card">
+          <div class="word-main">
+            <div class="word-label">كلمة اليوم</div>
+            <div class="big" id="w-en">Hello</div>
+            <div class="ar" id="w-ar">أهلاً</div>
+            <div class="pron" id="w-pron">نطقها: هيللو</div>
+            <div class="sent" id="w-sent">Hello! My name is Karam.</div>
+          </div>
+          <div class="word-side">
+            <div class="word-badge">
+              <div class="wb-ico" id="w-emoji">🌟</div>
+              <div class="wb-date" id="w-date"></div>
+            </div>
+          </div>
+        </div>
 
-    <h3 style="margin-bottom:16px" class="reveal">🔤 12 كلمة لازم كل طفل يعرفها</h3>
-    <div class="words-grid" style="margin-bottom:34px" id="words-grid">
-      <div class="word-tile"><b>Hello</b><span>أهلاً</span></div>
-      <div class="word-tile"><b>Name</b><span>اسم</span></div>
-      <div class="word-tile"><b>Book</b><span>كتاب</span></div>
-      <div class="word-tile"><b>Pen</b><span>قلم</span></div>
-      <div class="word-tile"><b>School</b><span>مدرسة</span></div>
-      <div class="word-tile"><b>Teacher</b><span>مدرس</span></div>
-      <div class="word-tile"><b>Friend</b><span>صديق</span></div>
-      <div class="word-tile"><b>Happy</b><span>سعيد</span></div>
-      <div class="word-tile"><b>Big</b><span>كبير</span></div>
-      <div class="word-tile"><b>Small</b><span>صغير</span></div>
-      <div class="word-tile"><b>Play</b><span>يلعب</span></div>
-      <div class="word-tile"><b>Thank you</b><span>شكراً</span></div>
-    </div>
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <span class="lesson-tab">1</span>
+            <h3>تأسيس من الصفر</h3>
+            <p>الحروف وأصواتها، أول 100 كلمة، القراءة، وتكوين جملة من كلمتين.</p>
+          </article>
+          <article class="lesson-card">
+            <span class="lesson-tab">2</span>
+            <h3>منهج ابتدائي</h3>
+            <p>شرح كلمات المنهج، قواعد بسيطة، وتدريب على أسئلة الامتحان.</p>
+          </article>
+          <article class="lesson-card">
+            <span class="lesson-tab">3</span>
+            <h3>كلمات وألعاب</h3>
+            <p>كلمات جديدة كل حصة، وبتتثبت بلعبة أو مسابقة في آخر الحصة.</p>
+          </article>
+        </div>
 
-    <div class="grid g2">
-      <div class="reveal">
-        <h3 style="margin-bottom:16px">🗣️ عرّف نفسك بالإنجليزي</h3>
-        <div class="phrase-list">
-          <div class="phrase"><span class="num">1</span><div><b>My name is Ahmed.</b><span>اسمي أحمد.</span></div></div>
-          <div class="phrase"><span class="num">2</span><div><b>I am seven years old.</b><span>عندي سبع سنين.</span></div></div>
-          <div class="phrase"><span class="num">3</span><div><b>I am in grade two.</b><span>أنا في الصف التاني.</span></div></div>
-          <div class="phrase"><span class="num">4</span><div><b>I like football.</b><span>أنا بحب الكورة.</span></div></div>
-          <div class="phrase"><span class="num">5</span><div><b>Nice to meet you!</b><span>سعيد إني قابلتك.</span></div></div>
+        <h3 class="sub-head">12 كلمة لازم كل طفل يعرفها</h3>
+        <div class="words-grid" id="words-grid">
+          <div class="word-tile"><b>Hello</b><span>أهلاً</span></div>
+          <div class="word-tile"><b>Name</b><span>اسم</span></div>
+          <div class="word-tile"><b>Book</b><span>كتاب</span></div>
+          <div class="word-tile"><b>Pen</b><span>قلم</span></div>
+          <div class="word-tile"><b>School</b><span>مدرسة</span></div>
+          <div class="word-tile"><b>Teacher</b><span>مدرس</span></div>
+          <div class="word-tile"><b>Friend</b><span>صديق</span></div>
+          <div class="word-tile"><b>Happy</b><span>سعيد</span></div>
+          <div class="word-tile"><b>Big</b><span>كبير</span></div>
+          <div class="word-tile"><b>Small</b><span>صغير</span></div>
+          <div class="word-tile"><b>Play</b><span>يلعب</span></div>
+          <div class="word-tile"><b>Thank you</b><span>شكراً</span></div>
+        </div>
+
+        <div class="book-two">
+          <div>
+            <h3 class="sub-head">عرّف نفسك بالإنجليزي</h3>
+            <div class="phrase-list">
+              <div class="phrase"><span class="num">1</span><div><b>My name is Ahmed.</b><span>اسمي أحمد.</span></div></div>
+              <div class="phrase"><span class="num">2</span><div><b>I am seven years old.</b><span>عندي سبع سنين.</span></div></div>
+              <div class="phrase"><span class="num">3</span><div><b>I am in grade two.</b><span>أنا في الصف التاني.</span></div></div>
+              <div class="phrase"><span class="num">4</span><div><b>I like football.</b><span>أنا بحب الكورة.</span></div></div>
+              <div class="phrase"><span class="num">5</span><div><b>Nice to meet you!</b><span>سعيد إني قابلتك.</span></div></div>
+            </div>
+          </div>
+          <aside class="sticky-note">
+            <h4>نشاط البيت في 10 دقايق</h4>
+            <p>كل يوم اختار 5 حاجات في البيت (كوباية، كرسي، باب، كتاب، شنطة) واسأل ابنك اسمها بالإنجليزي.</p>
+            <ul>
+              <li>لو عرف 4 من 5، خد تصفيقة كبيرة</li>
+              <li>لو عرف أقل، كرروا نفس الـ5 بكرة</li>
+              <li>اللعبة أهم من الدرجة</li>
+            </ul>
+            <p class="tip-line" id="home-tip"></p>
+          </aside>
         </div>
       </div>
-      <div class="reveal">
-        <div class="card" style="height:100%">
-          <div class="ico i-sun">🏠</div>
-          <h3>نشاط البيت في 10 دقايق</h3>
-          <p>كل يوم اختار 5 حاجات في البيت (كوباية، كرسي، باب، كتاب، شنطة) واسأل ابنك اسمها بالإنجليزي.</p>
-          <ul>
-            <li>لو عرف 4 من 5، خد تصفيقة كبيرة</li>
-            <li>لو عرف أقل، كرروا نفس الـ5 بكرة</li>
-            <li>اللعبة أهم من الدرجة</li>
-          </ul>
-          <p style="margin-top:12px" id="home-tip"></p>
-        </div>
-      </div>
     </div>
 
-    <div style="text-align:center;margin-top:34px" class="reveal">
-      <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أسأل على حصص تأسيس إنجليزي لابني" href="#">💬 عايز ابنك يبدأ معايا</a>
+    <div class="center-cta">
+      <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أسأل على حصص تأسيس إنجليزي لابني" href="#">عايز ابنك يبدأ معايا</a>
     </div>
   </div>
 </section>
 
 <!-- ===================== قسم 4: تواصل ===================== -->
-<section class="sec bg-cream2" id="contact">
+<section class="sec sec-contact" id="contact">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">القسم الرابع</span>
-      <h2>📞 تواصل معايا</h2>
+      <h2>تواصل معايا</h2>
       <p>للحجز أو السؤال عن الحصص، كلمني على واتساب أو اتصل مباشرة.</p>
     </div>
 
@@ -477,8 +529,8 @@
           <span class="ci" style="background:var(--mint)">🕒</span>
           <span><b>الرد</b><span id="hours">برد على الواتساب في أقرب وقت</span></span>
         </div>
-        <div style="margin-top:18px">
-          <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أحجز" href="#" style="width:100%">💬 ابعت رسالة واتساب</a>
+        <div class="contact-cta">
+          <a class="btn wa" data-wa-text="السلام عليكم مستر كرم، عايز أحجز" href="#">ابعت رسالة واتساب</a>
         </div>
       </div>
 
@@ -503,7 +555,7 @@
           <summary>إيه اللي محتاجينه في المكان؟</summary>
           <p>مساحة فاضية للحركة، كهرباء لو فيه صوتيات، وعدد الأطفال المتوقع قبل الحفلة.</p>
         </details>
-        <p style="font-size:.88rem;color:#8A7CA5;margin-top:14px" id="contact-tip"></p>
+        <p class="contact-tip" id="contact-tip"></p>
       </div>
     </div>
   </div>
@@ -517,7 +569,7 @@
       <div>
         <h4>مستر كرم | صانع البهجة</h4>
         <p>معلم إنجليزي تأسيس ومنهج ابتدائي، ومنظم حفلات ومسابقات وتحديات للأطفال.</p>
-        <p>📱 <a href="tel:+201142229391">01142229391</a></p>
+        <p class="footer-phone"><a href="tel:+201142229391">01142229391</a></p>
       </div>
       <div>
         <h4>الموقع</h4>
@@ -534,11 +586,11 @@
     </div>
     <div class="footer-bottom">
       <span>© <span id="year">2026</span> مستر كرم. كل الحقوق محفوظة.</span>
-      <span>الموقع بيتحدث أوتوماتيك كل يوم ✨</span>
+      <span>الموقع بيتحدث أوتوماتيك كل يوم</span>
     </div>
   </div>
 </footer>
 
-<script src="assets/app.js?v=20261231c" defer></script>
+<script src="assets/app.js?v=20270101a" defer></script>
 </body>
 </html>

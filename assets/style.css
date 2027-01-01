@@ -607,13 +607,12 @@ footer p{font-size:.9rem;color:#C9BFDD}
 @media(max-width:640px){
   body{font-size:16.5px;line-height:1.8}
   section[id]{scroll-margin-top:74px}
-  .topbar-in{flex-wrap:nowrap;gap:8px;padding:7px 0}
-  .brand{font-size:.98rem;gap:8px}
+  .topbar-in{flex-wrap:nowrap;gap:6px;padding:7px 0}
+  .brand{flex:0 0 auto;gap:0}
   .brand .dot{width:34px;height:34px;border-radius:10px}
-  .brand small{display:none}
-  nav.menu{flex-wrap:nowrap;overflow-x:auto;gap:2px;scrollbar-width:none;-ms-overflow-style:none}
-  nav.menu::-webkit-scrollbar{display:none}
-  nav.menu a{white-space:nowrap;font-size:.82rem;padding:6px 9px}
+  .brand .txt{display:none}
+  nav.menu{flex:1 1 auto;min-width:0;flex-wrap:nowrap;justify-content:space-between;gap:2px}
+  nav.menu a{white-space:nowrap;font-size:.84rem;padding:6px 9px}
   .hero{padding:14px 0 6px}
   .hero-bunting{height:44px}
   .hero-bunting svg{height:44px}

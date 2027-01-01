@@ -52,7 +52,7 @@
     if (t && f.title) { t.textContent = f.title; }
     if (x && f.text) { x.textContent = f.text; }
     if (b && f.badge) { b.textContent = f.badge; }
-    if (d) { d.textContent = "آخر تحديث: " + arDate(data.updated); }
+    if (d) { d.textContent = ""; }
   }
 
   /* ---------- الفيديوهات ---------- */

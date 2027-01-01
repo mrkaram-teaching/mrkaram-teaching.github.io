@@ -9,6 +9,11 @@ items = bank["featured"]
 day = datetime.now(ZoneInfo("Africa/Cairo")).toordinal()
 featured = items[day % len(items)]
 
+# الباقة بتتغير كل يوم للتنويع، لكن مفيش "عرض اليوم" ولا سعر ولا تاريخ عرض.
+# البادج ثابت ومحايد عشان الموقع مايوعدش بوعد مش من العميل.
+featured = dict(featured)
+featured["badge"] = "باقة من بنك الباقات"
+
 write_json("parties.json", {
     "updated": now_iso(),
     "featured": featured,

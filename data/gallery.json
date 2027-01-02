@@ -1,6 +1,11 @@
 {
-  "updated": "2027-01-01T18:30:00+02:00",
+  "updated": "2027-01-02T08:00:00+02:00",
   "note": "صور المعارض. بتظهر أوتوماتيك في قسم الحفلات وقسم الأنشطة. الطريقة في assets/img/README.md",
-  "parties": [],
+  "parties": [
+    {
+      "src": "assets/img/parties/party-01.jpg",
+      "alt": "صورة من الحفلات"
+    }
+  ],
   "activities": []
 }

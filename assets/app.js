@@ -120,7 +120,9 @@
     if (!box) { return; }
     items = (items || []).filter(function (it) { return it && it.src; });
     var html = "";
+    box.classList.remove("g-n1", "g-n2", "g-n3");
     if (items.length) {
+      box.classList.add("g-n" + Math.min(items.length, 3));
       for (var i = 0; i < items.length; i++) {
         var it = items[i];
         html += '<figure class="g-item">' +
